@@ -27,6 +27,16 @@ body {
   left: 5%;
 }
 
+/** The logo link is a background image, so its name lives in hidden text for screen readers and crawlers. */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
 .miui_menu {
   position: absolute;
   top: 8px;
