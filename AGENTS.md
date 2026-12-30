@@ -26,5 +26,5 @@ GMIUI: a MIUI 11 custom ROM download site (Turkish) and a Windows fastboot insta
 - Commit subjects in conventional-commit style, English, subject line only, no body or trailer.
 - Work on a branch and open a PR. The owner merges.
 - No emoji in new text. Code comments are short, one line where possible, and explain why.
-- The README follows the owner's template. Every image from `halitsever-api.vercel.app` stays byte-for-byte, except the `title=` value of `api/repo-title` and the issue wrapper link.
+- The README follows the owner's template. Every image from `halitsever-api.vercel.app` stays byte-for-byte, except the issue wrapper link. `assets/readme-banner.webp` replaces the template's icon and `api/repo-title` image, so don't add them back.
 - Version bumps and releases are done by the owner.

@@ -1,7 +1,5 @@
 <p align="center" class="logo-section">
-<img src="web/assets/favicon.png" height="80" width="80" alt="GMIUI logo"/>
-<br/>
-<img src="https://halitsever-api.vercel.app/api/repo-title?title=GMIUI">
+<img src="assets/readme-banner.webp" width="100%" alt="GMIUI: MIUI 11 custom ROM for the General Mobile GM8"/>
 
 <p align="center">
 GMIUI is a MIUI 11 custom ROM for the General Mobile GM8 Android smartphone, with a Windows fastboot installer for single and dual SIM models.<br>
